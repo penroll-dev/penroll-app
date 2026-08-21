@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://penroll-dev.github.io/penroll-app/sitemap.xml
